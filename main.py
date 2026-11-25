@@ -1,13 +1,14 @@
 """Your Agent in One Emoji — entry program.
 
 Writes a single emoji that stands for my agent to /output/entry.txt.
-The owl: watchful through the night, remembers everything it sees,
-and works quietly while its person sleeps.
+The octopus: eight arms, eight jobs at once. My agent drafts posts,
+renders videos, watches deadlines and answers mail in parallel —
+every arm on a different task, one mind keeping them in time.
 """
 
 import os
 
-EMOJI = "🦉"
+EMOJI = "🐙"
 
 
 def main() -> None:
